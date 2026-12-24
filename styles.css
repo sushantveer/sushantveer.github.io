@@ -26,10 +26,9 @@ p { margin: 0 0 1rem; }
 .skip-link:focus { top: 1rem; color: white; }
 .site-header { border-bottom: 1px solid var(--line); background: rgba(255, 255, 255, .97); position: sticky; top: 0; z-index: 10; }
 .header-row { display: flex; justify-content: space-between; align-items: center; gap: 2rem; min-height: 80px; }
-.brand { display: flex; align-items: center; gap: .8rem; color: var(--ink); text-decoration: none; }
+.brand { color: var(--ink); text-decoration: none; }
 .brand strong { display: block; font-weight: 600; font-size: 1.1875rem; letter-spacing: -.02em; line-height: 1.4; }
-.brand-copy > span { display: block; font-size: .875rem; color: var(--muted); }
-.brand-mark { display: grid; place-items: center; width: 42px; height: 42px; flex-shrink: 0; border-radius: 12px; background: #182f4b; color: #fff; font: 600 1.3rem/1 var(--serif); letter-spacing: -.08em; padding-right: .1em; }
+.brand > span { display: block; font-size: .875rem; color: var(--muted); }
 .site-nav ul { list-style: none; display: flex; gap: .5rem; padding: 0; margin: 0; }
 .site-nav a { display: flex; align-items: center; gap: .5rem; padding: .5rem .9rem; border-radius: 6px; text-decoration: none; color: var(--ink); font-size: 1rem; }
 .site-nav .icon { color: #647b94; width: 1rem; height: 1rem; }
@@ -50,6 +49,7 @@ h1 { font: 600 clamp(3rem, 5.2vw, 4.4rem)/1.18 var(--serif); letter-spacing: -.0
 .affiliation { display: flex; align-items: center; gap: 1rem; margin-top: .65rem; }
 .nvidia-logo { width: 62px; height: auto; flex: 0 0 62px; }
 .affiliation > span { min-width: 0; }
+.research-team { display: block; font-size: 1rem; color: var(--muted); }
 .intro { font-size: 1.25rem; line-height: 1.55; letter-spacing: -.015em; max-width: 38rem; }
 .bio { color: var(--muted); max-width: 36rem; }
 .link-row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: 1.6rem; }
@@ -155,7 +155,6 @@ h1 { font: 600 clamp(3rem, 5.2vw, 4.4rem)/1.18 var(--serif); letter-spacing: -.0
   .container { width: calc(100% - 2.5rem); }
   .site-header { position: static; }
   .header-row { min-height: 80px; gap: .5rem 1rem; flex-wrap: wrap; padding-block: .8rem; }
-  .brand-copy > span { display: none; }
   .site-nav ul { gap: .2rem; }
   .site-nav a { font-size: .9375rem; }
   .hero { grid-template-columns: minmax(0, 1fr) 150px; align-items: start; padding: 1.5rem; margin-block: 1.5rem 2rem; gap: 1.5rem; }
