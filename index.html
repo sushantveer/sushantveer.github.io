@@ -4,16 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sushant Veer | Physical AI Safety Research</title>
-  <meta name="description" content="Sushant Veer, Staff Research Scientist and Research Tech Lead at NVIDIA Halos, develops methods for evaluating and improving the safety and robustness of learning-based autonomous systems using generative world models, reasoning vision-language models, statistical learning, and control.">
+  <meta name="description" content="Sushant Veer, Senior Research Scientist (Staff-level) and Research Tech Lead at NVIDIA Halos, develops methods for evaluating and improving the safety and robustness of learning-based autonomous systems using generative world models, reasoning vision-language models, statistical learning, and control.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20260905-1">
+  <link rel="stylesheet" href="styles.css?v=20261223-1">
+  <script src="featured.js" defer></script>
   <script src="publications.js?v=20260905-1" defer></script>
 </head>
 <body>
   <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
     <defs>
+      <symbol id="icon-feature" viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5L7 14.5l-5-5 7-1z"/></symbol>
+      <symbol id="icon-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
+      <symbol id="icon-model" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></symbol>
+      <symbol id="icon-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></symbol>
       <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 7v14M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/></symbol>
       <symbol id="icon-file" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8zM14 3v5h5M8 12h8M8 16h6"/></symbol>
       <symbol id="icon-journal" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 3v18M12 8h5M12 12h5M12 16h3"/></symbol>
@@ -35,6 +40,7 @@
       <nav class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="#about"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-user"></use></svg>About</a></li>
+          <li><a href="#featured"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-feature"></use></svg>Featured Research</a></li>
           <li><a href="#publications"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-book"></use></svg>Publications</a></li>
           <li><a href="#education"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-graduation"></use></svg>Background</a></li>
         </ul>
@@ -50,7 +56,7 @@
           <h1 id="home-title">Sushant Veer</h1>
           <p class="role affiliation">
             <img class="nvidia-logo" src="images/nvidia-logo.png" alt="" width="88" height="70">
-            <span>Staff Research Scientist, Research Tech Lead @ <a href="https://blogs.nvidia.com/blog/physical-ai-halos-safety/">NVIDIA Halos</a></span>
+            <span>Senior Research Scientist (Staff-level), Research Tech Lead @ <a href="https://blogs.nvidia.com/blog/physical-ai-halos-safety/">NVIDIA Halos</a></span>
           </p>
           <p class="intro">I develop methods for evaluating and improving the safety and robustness of learning-based autonomous systems.</p>
           <p class="bio">My research brings together generative world models, reasoning vision-language models (VLMs), statistical learning, and control, with applications in autonomous driving and robotics.</p>
@@ -63,6 +69,45 @@
         <figure class="portrait">
           <img src="images/sveer.jpg" alt="Sushant Veer" width="1844" height="1806" fetchpriority="high">
         </figure>
+      </section>
+
+      <section class="feature" id="featured" aria-labelledby="featured-title">
+        <div class="feature-heading">
+          <div>
+            <p class="eyebrow">Featured Research <time datetime="2026-12">December 2026</time></p>
+            <h2 id="featured-title">NVIDIA Halos SAFE</h2>
+          </div>
+          <a class="profile-link primary-link" href="https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/">
+            <svg class="icon" aria-hidden="true"><use href="#icon-journal"></use></svg>Read technical blog
+          </a>
+        </div>
+        <p class="feature-summary">How does a self-driving car respond when a van suddenly cuts into its lane? We use world models to recreate rare hazards, vision-language models to explain unsafe behavior, and statistical methods to estimate risk from simulation and road tests.</p>
+        <figure class="comparison">
+          <div class="comparison-media">
+            <video controls playsinline muted preload="none" width="1440" height="332" src="images/halos-safe.mp4" poster="images/halos-safe.jpg" aria-label="Fleet footage and simulated cut-in, side by side" aria-describedby="comparison-caption"></video>
+            <span class="scene-label" aria-hidden="true">Fleet footage</span>
+            <span class="scene-label hazard" aria-hidden="true">Simulated cut-in</span>
+            <button type="button" hidden aria-label="Play the eight-second driving comparison">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.9Q6 2 7.8 3l13 8q1.6 1 0 2l-13 8Q6 22 6 20.1Z"/></svg>
+            </button>
+          </div>
+          <figcaption id="comparison-caption">The white van stays in the adjacent lane in the original footage. Halos Scenario Transfer puts it in the car’s path in AlpaSim.</figcaption>
+        </figure>
+        <div class="feature-resources">
+          <a href="https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Halos-Scenario-Transfer">
+            <svg class="icon" aria-hidden="true"><use href="#icon-data"></use></svg>
+            <span>Halos Scenario Transfer<small>Dataset · 366 driving scenes</small></span>
+          </a>
+          <a href="https://huggingface.co/nvidia/Halos-Safety-Reasoner">
+            <svg class="icon" aria-hidden="true"><use href="#icon-model"></use></svg>
+            <span>Halos Safety Reasoner<small>Model · Driving video analysis</small></span>
+          </a>
+          <a href="https://github.com/NVIDIA/halos-safe">
+            <svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg>
+            <span>Halos SAFE on GitHub<small>Code · Evaluation workflows</small></span>
+          </a>
+        </div>
+        <p class="feature-papers"><strong>Related papers</strong> <a href="https://arxiv.org/abs/2612.03058">CrashTransfer</a> <a href="https://arxiv.org/abs/2606.05159">X4Val</a> <a href="https://arxiv.org/abs/2506.20553">Sim2Val</a></p>
       </section>
 
       <div class="research-layout" id="publications">

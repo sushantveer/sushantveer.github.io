@@ -7,6 +7,7 @@ Personal academic website in plain static HTML/CSS.
 - Main page: `index.html`
 - Shared styles: `styles.css`
 - Category-link and print enhancements: `publications.js`
+- Featured research video and playback: `featured.js`, `images/halos-safe*`
 - Assets: `images/`, `publications/papers/`
 
 The page is static and needs no build step. Publication categories use native
@@ -60,3 +61,11 @@ patent status descriptions were carried forward and were not reverified.
 
 `images/nvidia-logo.png` is the logo used on the official ASPIRE group website,
 [downloaded from NVIDIA Research](https://research.nvidia.com/labs/avg/images/logo_hu2fe6632db44d28c9b9d53edd3914c1d6_112452_0x70_resize_lanczos_3.png).
+
+## Halos SAFE comparison
+
+The clip comes from [Figure 1 of the NVIDIA technical blog](https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/).
+Both layouts use the same eight seconds of [source footage](https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/front-camera-views-highway-traffic-dusk.gif).
+The MP4s crop the original title strip and some sky so the labels can be rendered
+as HTML. The stacked version places fleet footage above the AlpaSim scenario.
+The JPEG posters show the cut-in at 7.8 seconds.
