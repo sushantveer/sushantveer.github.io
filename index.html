@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20260905-1">
-  <script src="publications.js?v=20260905-1" defer></script>
+  <link rel="stylesheet" href="styles.css?v=selected-1">
+  <script src="publications.js?v=selected-1" defer></script>
 </head>
 <body>
   <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -35,7 +35,7 @@
       <nav class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="#about"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-user"></use></svg>About</a></li>
-          <li><a href="#publications"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-book"></use></svg>Publications</a></li>
+          <li><a href="#selected-publications"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-book"></use></svg>Publications</a></li>
           <li><a href="#education"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-graduation"></use></svg>Background</a></li>
         </ul>
       </nav>
@@ -65,6 +65,72 @@
         </figure>
       </section>
 
+      <section id="selected-publications" aria-labelledby="selected-title">
+        <div class="selected-heading">
+          <h2 id="selected-title"><span class="heading-icon"><svg class="icon" aria-hidden="true"><use href="#icon-journal"></use></svg></span>Selected Publications</h2>
+          <div class="selected-actions">
+            <button type="button" hidden>Play previews</button>
+            <a href="#publications">All publications</a>
+          </div>
+        </div>
+        <ul class="selected-list">
+          <li>
+            <video width="480" height="270" muted loop playsinline preload="none" poster="images/selected/scenario-transfer.jpg" src="images/selected/scenario-transfer.mp4" aria-label="A simulated van cuts into the lane on a highway at dusk."></video>
+            <div>
+              <h3 class="pub-title"><a href="https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Halos-Scenario-Transfer">Halos Scenario Transfer</a></h3>
+              <p class="pub-authors">NVIDIA Halos Team · <strong>Sushant Veer</strong> (lead)</p>
+              <p class="selected-venue">December 2026</p>
+              <p class="selected-links"><a href="https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/">Tech blog</a> <span aria-hidden="true">/</span> <a href="https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Halos-Scenario-Transfer">Dataset</a> <span aria-hidden="true">/</span> <a href="https://arxiv.org/abs/2612.03058">arXiv</a></p>
+            </div>
+          </li>
+          <li>
+            <video width="480" height="270" muted loop playsinline preload="none" poster="images/selected/safety-reasoner.jpg" src="images/selected/safety-reasoner.mp4" aria-label="A driving simulation with a planned route and the model’s assessment."></video>
+            <div>
+              <h3 class="pub-title"><a href="https://huggingface.co/nvidia/Halos-Safety-Reasoner">Halos Safety Reasoner</a></h3>
+              <p class="pub-authors">NVIDIA Halos Team · <strong>Sushant Veer</strong> (lead)</p>
+              <p class="selected-venue">December 2026</p>
+              <p class="selected-links"><a href="https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/">Tech blog</a> <span aria-hidden="true">/</span> <a href="https://huggingface.co/nvidia/Halos-Safety-Reasoner">Model</a></p>
+            </div>
+          </li>
+          <li>
+            <video width="480" height="270" muted loop playsinline preload="none" poster="images/selected/driving-risks.jpg" src="images/selected/driving-risks.mp4" aria-label="Dashcam footage of a taxi entering traffic on a city street."></video>
+            <div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2612.34715">Do World Models Help Vision–Language Models Anticipate Driving Risks?</a></h3>
+              <p class="pub-authors">Han Qi, Wenhao Ding, Shuhong Zheng, Chaowei Xiao, Xinshuo Weng, Boris Ivanovic, Marco Pavone, Heng Yang, <strong>Sushant Veer</strong></p>
+              <p class="selected-venue">arXiv 2026</p>
+              <p class="selected-links"><a href="https://arxiv.org/abs/2612.34715">arXiv</a> <span aria-hidden="true">/</span> <a href="https://han20192019.github.io/world-models-driving-risk/">Website</a></p>
+            </div>
+          </li>
+          <li>
+            <video width="480" height="270" muted loop playsinline preload="none" poster="images/selected/crashtransfer.jpg" src="images/selected/crashtransfer.mp4" aria-label="A world model generates a car cutting in from the right."></video>
+            <div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2612.03058">CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models</a></h3>
+              <p class="pub-authors">Kensuke Nakamura, Wenhao Ding, Ran Tian, Apoorva Sharma, Karen Leung, Boris Ivanovic, Marco Pavone, Andrea Bajcsy, <strong>Sushant Veer</strong></p>
+              <p class="selected-venue">arXiv 2026</p>
+              <p class="selected-links"><a href="https://arxiv.org/abs/2612.03058">arXiv</a> <span aria-hidden="true">/</span> <a href="https://kensukenk.github.io/CrashTransfer/">Website</a></p>
+            </div>
+          </li>
+          <li>
+            <video width="480" height="270" muted loop playsinline preload="none" poster="images/selected/dangerworld.jpg" src="images/selected/dangerworld.mp4" aria-label="A simulated rear-end collision on a highway."></video>
+            <div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2612.29367">DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies</a></h3>
+              <p class="pub-authors">Shuhong Zheng, <strong>Sushant Veer</strong>, Thomas Tian, Han Qi, Yulong Cao, Chaowei Xiao, Yan Wang, Igor Gilitschenski, Boris Ivanovic, Marco Pavone, Xinshuo Weng</p>
+              <p class="selected-venue">arXiv 2026</p>
+              <p class="selected-links"><a href="https://arxiv.org/abs/2612.29367">arXiv</a></p>
+            </div>
+          </li>
+          <li>
+            <video width="480" height="270" muted loop playsinline preload="none" poster="images/selected/stressdream.jpg" src="images/selected/stressdream.mp4" aria-label="A robot arm attempts to stack an orange block on a blue block."></video>
+            <div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2606.00267">StressDream: Steering Video World Models for Robust Policy Evaluation and Improvement</a></h3>
+              <p class="pub-authors">Junwon Seo, <strong>Sushant Veer</strong>, Ran Tian, Wenhao Ding, Apoorva Sharma, Karen Leung, Edward Schmerling, Marco Pavone, Andrea Bajcsy</p>
+              <p class="selected-venue">Conference on Robot Learning (CoRL) 2026</p>
+              <p class="selected-links"><a href="https://arxiv.org/abs/2606.00267">arXiv</a> <span aria-hidden="true">/</span> <a href="https://stressdream.github.io/">Website</a> <span aria-hidden="true">/</span> <a href="https://github.com/CMU-IntentLab/StressDream">Code</a></p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
       <div class="research-layout" id="publications">
         <aside class="section-index">
           <p class="eyebrow">Browse publications</p>
@@ -79,7 +145,7 @@
         </aside>
         <div class="research-content">
           <div class="archive-heading">
-            <h2><span class="heading-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-book"></use></svg></span>Publications</h2>
+            <h2><span class="heading-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-book"></use></svg></span>All Publications</h2>
             <p>Journal articles, conference papers, and work in progress. <a href="https://scholar.google.com/citations?user=1FiIlQsAAAAJ&amp;hl=en">View Google Scholar</a></p>
           </div>
       <details class="section publication-section" id="preprints" aria-labelledby="preprints-title">

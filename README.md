@@ -30,6 +30,22 @@ Then open `http://localhost:8000`.
 
 Older `*.jemdoc` and `jemdoc.css` files are kept as historical references and are no longer the primary source for the live pages.
 
+## Selected publications
+
+The six rows in `#selected-publications` are curated separately from the full
+archive at `#publications`. Each uses a silent video and a still frame from
+the same example in `images/selected/`. The clips are cropped or scaled to
+16:9. The preview control and reduced-motion behavior live in `publications.js`.
+
+Preview sources, in display order:
+
+- Halos Scenario Transfer and Halos Safety Reasoner use the simulated cut-in
+  and the front camera view from Figures 1 and 4 of the [NVIDIA technical blog](https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/).
+- [Driving risks](https://han20192019.github.io/world-models-driving-risk/) uses the first example in the recorded scenes video.
+- [CrashTransfer](https://kensukenk.github.io/CrashTransfer/) uses the generated view from CI005.
+- [DangerWorld](https://zsh2000.github.io/dangerworld/) uses the rear-end collision example.
+- [StressDream](https://stressdream.github.io/) uses the block-stacking example from the manipulation experiments.
+
 ## Publication verification
 
 See [the September 6, 2026 audit](PUBLICATION_AUDIT.md) for the entry-by-entry

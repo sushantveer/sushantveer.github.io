@@ -1,3 +1,44 @@
+// Only animate previews while their rows are visible.
+(() => {
+  const toggle = document.querySelector('.selected-actions button');
+  if (!toggle || !('IntersectionObserver' in window)) return;
+
+  const visible = new Set();
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let playing = !reducedMotion.matches;
+
+  function syncPlayback() {
+    toggle.textContent = playing ? 'Pause previews' : 'Play previews';
+    toggle.classList.toggle('playing', playing);
+    for (const video of visible) {
+      if (playing) video.play().catch(() => {}); // Keep the poster if autoplay is blocked.
+      else video.pause();
+    }
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      if (isIntersecting) visible.add(target);
+      else {
+        visible.delete(target);
+        target.pause();
+      }
+    }
+    syncPlayback();
+  });
+  document.querySelectorAll('.selected-list video').forEach(video => observer.observe(video));
+  toggle.hidden = false;
+  toggle.addEventListener('click', () => {
+    playing = !playing;
+    syncPlayback();
+  });
+  reducedMotion.addEventListener('change', () => {
+    playing = !reducedMotion.matches;
+    syncPlayback();
+  });
+  syncPlayback();
+})();
+
 // Native disclosures work without JavaScript; enhance category links and printing.
 (() => {
   const categories = [...document.querySelectorAll('details.publication-section')];
